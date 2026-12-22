@@ -1,9 +1,9 @@
 body {
-    font-family: monospace;
     background-image:url(../Bilder/HG-1.jpeg);
-    font-family:Arial, Helvetica, sans-serif;
-    background-color: #222;
-    font-family: Arial, sans-serif;
+    background-size: cover; /*Das Hintergrundbiöd füllt das gesamte Background*/
+    background-position: center; /*Hintergrundbild zentrieren*/
+    background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
+    font-family:Georgia, Times, 'Times New Roman', serif;
 }
 h1{background-color: dimgrey;
     text-align: center;
@@ -24,4 +24,7 @@ a{
     text-decoration: none;
     margin: auto;
     font-size: 1.5em;
+}
+.navigation{
+    
 }
