@@ -5,9 +5,10 @@ body {
     background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
     font-family:Georgia, Times, 'Times New Roman', serif;
 }
-h1{background-color: dimgrey;
+.titel{background-color: dimgrey;
     text-align: center;
     padding: 1em;
+    margin-bottom: 0%;
 }
 h2{background-color: dimgrey;
     text-align: center;
@@ -15,16 +16,30 @@ h2{background-color: dimgrey;
     margin-top: 27em;
     margin-bottom: 0.5%;
 }
-a{
+.start{
     display: block;
     color: white;
-    background-color: red;
+    background-color: darkred;
     text-align: center;
     padding: 3em;
     text-decoration: none;
     margin: auto;
     font-size: 1.5em;
 }
-.navigation{
-    
+nav ul {
+    font-family:Georgia, Times, 'Times New Roman', serif ;
+    text-align: center;
+    list-style: none;
+    background-color: darkgray;
+    padding: 0.5%;
+    margin-top: auto;
 }
+nav ul a{
+    text-decoration: none;
+    color: white;
+    margin: 0 4em;
+}
+
+
+
+

@@ -1,0 +1,74 @@
+body{
+    background-image: url("../Bilder/GO-1.png");
+    background-size: cover; /*Das Hintergrundbiöd füllt das gesamte Background*/
+    background-position: center; /*Hintergrundbild zentrieren*/
+    background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    min-height: 100vh;
+}
+h1{
+    position: relative;
+    color: white;
+    text-align: center;
+    margin: 3em;
+}
+form{
+    color: white;
+    
+}
+.vorname-feld input:valid{
+    color: white;
+    background-color: darkgreen;
+}
+.vorname-feld input:invalid{
+    color: white;
+    background-color: darkgray;
+}
+.feedback-feld textarea:valid{
+    color: white;
+    background-color: darkgreen;
+}
+.feedback-feld textarea:invalid{
+    color: white;
+    background-color: darkgray;
+}
+.vorname-feld{
+    text-align: center;
+    margin-bottom: 5%;
+}
+.feedback-feld{
+    text-align: center;
+}
+.vorname-feld label{
+    display: block;
+    font-size: 2em;
+}
+.feedback-feld label{
+    display: block;
+    font-size: 2em;
+}
+.vorname-feld input{
+    padding: 5%;
+    text-align: center;
+}
+.feedback-feld textarea{
+    padding: 10%;
+    text-align: center;
+}
+.feedback-feld input{
+    padding: 2% 6.8%;
+}
+form:valid input[type="submit"] {
+    background-color: darkgreen;
+    color: white;
+}
+
+form:invalid input[type="submit"] {
+    background-color: darkgray;
+    color: white;
+}
+a{
+    position: absolute;
+    padding: 1.7em 5.6em;
+    left: 31em;
+}

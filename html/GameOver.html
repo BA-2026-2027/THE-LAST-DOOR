@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../css/gameover.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GAME OVER</title>
+    </head>
+        <body>
+            <main>
+                <h1>DAS ENDE DEINER REISE</h1>
+                <form action="ende.html" method="post">
+                    <div class="vorname-feld">
+                        <label for="vorname">Vorname: </label><br>
+                        <input type="text" id="vorname" name="vorname" placeholder="Vorname eingeben" minlength="3" required>
+                    </div>
+                    <div class="feedback-feld">
+                        <label for="feedback">Dein Feedback: </label><br>
+                        <textarea name="feedback" id="feedback" placeholder="Wie hat dir das Spiel gefallen?" minlength="10" required></textarea><br>
+                        <input type="reset" value="Reset">
+                        <input type="submit" value="Senden">
+                    </div>
+                </form>
+            </main>
+        </body>
+</html>

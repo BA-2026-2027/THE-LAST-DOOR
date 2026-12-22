@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Door One</title>
+        <link rel="stylesheet" href="../css/tuer1.css">
+    </head>
+    <body>
+        <video id="DoorOneVideo" controls autoplay>
+            <source src="../Videos/Doorone.mp4" type="video/mp4">
+            <p>Your Browser does not support the video tag.</p>
+        </video>
+        <script> //JavaScript fängt an
+                const video = document.getElementById("DoorOneVideo"); //Video finden
+
+                video.addEventListener("ended", function() { //Video Beendung
+                    window.location.href = "GameOver.html"; //weiterleitung
+            });
+        </script>
+    </body>
+</html>

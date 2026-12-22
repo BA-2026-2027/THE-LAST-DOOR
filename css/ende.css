@@ -1,0 +1,47 @@
+body{
+    background-image: url("../Bilder/TE-1.png");
+    background-size: cover; /*Das Hintergrundbiöd füllt das gesamte Background*/
+    background-position: center; /*Hintergrundbild zentrieren*/
+    background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    min-height: 100vh;
+}
+h1{
+    top: 13%;
+    position: absolute;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+h2{
+    width: 100%;
+    position: absolute;
+    top: 22%;
+    color: white;
+    text-align: center;
+    font-size: 1em;
+}
+.Frag{
+    position: absolute;
+    color: white;
+    top: 33%;
+    text-align: center;
+    font-size: 2em;
+}
+.Back{
+    position: absolute;
+    width: 100%;
+    top: 45%;
+    text-align: center;
+    color: white;
+}
+.Left{
+    position: absolute;
+    width: 100%;
+    top: 55%;
+    text-align: center;
+    color: white;
+}
+a{
+    text-decoration: none;
+}
