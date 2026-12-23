@@ -40,3 +40,41 @@ p{
     top: 31%;
     left: 57%;
 }
+@media (max-width: 600px) {
+.Himmel{
+    position: absolute;
+    width: 29%;
+    height: 53%;
+    top: 31%;
+    left: 12%;
+}
+.Hoelle{
+    position: absolute;
+    width: 29%;
+    height: 53%;
+    top: 31%;
+    left: 62%;
+}
+p{
+    position: absolute;
+    background-color: dimgrey;
+    padding: 2em;
+    text-align: center;
+    width: 100%;
+    top: 20%;
+    margin: 1em 0;
+    padding: 1em 0;
+    font-size: 0.8em;
+}
+#text {
+    position: absolute;
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    background-color: dimgrey;
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+    margin: 1em 0;
+    padding: 0.7em 0;
+    font-size: 1.5em;
+}
+}
