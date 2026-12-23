@@ -12,16 +12,15 @@ p{
     padding: 2em;
     text-align: center;
     width: 100%;
-    top: 12%;
+    top: 20%;
     margin: 1em 0;
-    padding: 2em 0;
+    padding: 1em 0;
 }
-h1{
+#text {
     position: absolute;
     font-family:Georgia, Times, 'Times New Roman', serif;
     background-color: dimgrey;
     text-align: center;
-    padding: 1em;
     bottom: 0;
     width: 100%;
     margin: 1em 0;

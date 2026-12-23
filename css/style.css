@@ -1,3 +1,4 @@
+
 body {
     background-image:url(../Bilder/HG-1.jpeg);
     background-size: cover; /*Das Hintergrundbiöd füllt das gesamte Background*/
@@ -5,7 +6,7 @@ body {
     background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
     font-family:Georgia, Times, 'Times New Roman', serif;
 }
-.titel{background-color: dimgrey;
+#titel{background-color: dimgrey;
     text-align: center;
     padding: 1em;
     margin-bottom: 0%;
@@ -13,7 +14,7 @@ body {
 h2{background-color: dimgrey;
     text-align: center;
     padding: 1em;
-    margin-top: 27em;
+    margin-top: 20em;
     margin-bottom: 0.5%;
 }
 .start{
@@ -25,19 +26,6 @@ h2{background-color: dimgrey;
     text-decoration: none;
     margin: auto;
     font-size: 1.5em;
-}
-nav ul {
-    font-family:Georgia, Times, 'Times New Roman', serif ;
-    text-align: center;
-    list-style: none;
-    background-color: darkgray;
-    padding: 0.5%;
-    margin-top: auto;
-}
-nav ul a{
-    text-decoration: none;
-    color: white;
-    margin: 0 4em;
 }
 
 

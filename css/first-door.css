@@ -7,13 +7,16 @@ body{
     min-height: 100vh;
 }
 h1{
-    position: absolute;
     font-family:Georgia, Times, 'Times New Roman', serif;
     background-color: dimgrey;
     text-align: center;
     padding: 1.3em;
     bottom: 0;
     width: 100%;
+}
+#bottom-text{
+    position: absolute;
+    bottom: 20px;
 }
 .tuer1{
     position: absolute;
@@ -40,17 +43,4 @@ h1{background-color: dimgrey;
     text-align: center;
     padding: 1em;
     margin-bottom: 0%;
-}
-nav ul {
-    font-family:Georgia, Times, 'Times New Roman', serif ;
-    text-align: center;
-    list-style: none;
-    background-color: darkgray;
-    padding: 0.5%;
-    margin-top: auto;
-}
-nav ul a{
-    text-decoration: none;
-    color: white;
-    margin: 0 4em;
 }

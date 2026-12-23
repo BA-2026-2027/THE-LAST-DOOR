@@ -1,0 +1,21 @@
+*{
+    text-align: center;
+    color: white;
+}
+body{
+    background-image: url("../Bilder/GO-1.png");
+    background-size: cover; /*Das Hintergrundbiöd füllt das gesamte Background*/
+    background-position: center; /*Hintergrundbild zentrieren*/
+    background-repeat: no-repeat; /*Hintergrundbild wiederholt sich nicht(Damit Das bild nicht nacheinander oder untereinander erscheint)*/
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    min-height: 100vh;
+    margin-top: 5em;
+}
+p{
+    margin: 2em;
+}
+a{
+    text-decoration: none;
+    background-color: dimgrey;
+    padding: 1em;
+}
