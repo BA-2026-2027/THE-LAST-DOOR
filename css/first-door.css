@@ -44,3 +44,26 @@ h1{background-color: dimgrey;
     padding: 1em;
     margin-bottom: 0%;
 }
+@media (max-width: 600px) {
+.tuer1{
+    position: absolute;
+    width: 29%;
+    height: 32%;
+    top: 40%;
+    left: 1%;
+}
+.tuer2{
+    position: absolute;
+    width: 29%;
+    height: 32%;
+    top: 40%;
+    left: 38%;
+}
+.tuer3{
+    position: absolute;
+    width: 29%;
+    height: 32%;
+    top: 40%;
+    left: 73%;
+}
+}
